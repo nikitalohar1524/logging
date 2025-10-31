@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Nikita\\LoggingPostgres\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{58B156C1-9A91-4B89-8858-AD0BEDB7E8FD}|LoggingPostgres\\LoggingPostgres.csproj|d:\\nikita\\loggingpostgres\\loggingpostgres\\migrations\\loggingdb\\20251031065859_initiallogsetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58B156C1-9A91-4B89-8858-AD0BEDB7E8FD}|LoggingPostgres\\LoggingPostgres.csproj|solutionrelative:loggingpostgres\\migrations\\loggingdb\\20251031065859_initiallogsetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58B156C1-9A91-4B89-8858-AD0BEDB7E8FD}|LoggingPostgres\\LoggingPostgres.csproj|d:\\nikita\\loggingpostgres\\loggingpostgres\\migrations\\20251031065223_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58B156C1-9A91-4B89-8858-AD0BEDB7E8FD}|LoggingPostgres\\LoggingPostgres.csproj|solutionrelative:loggingpostgres\\migrations\\20251031065223_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58B156C1-9A91-4B89-8858-AD0BEDB7E8FD}|LoggingPostgres\\LoggingPostgres.csproj|d:\\nikita\\loggingpostgres\\loggingpostgres\\controllers\\userscontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58B156C1-9A91-4B89-8858-AD0BEDB7E8FD}|LoggingPostgres\\LoggingPostgres.csproj|solutionrelative:loggingpostgres\\controllers\\userscontroller .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58B156C1-9A91-4B89-8858-AD0BEDB7E8FD}|LoggingPostgres\\LoggingPostgres.csproj|d:\\nikita\\loggingpostgres\\loggingpostgres\\service\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58B156C1-9A91-4B89-8858-AD0BEDB7E8FD}|LoggingPostgres\\LoggingPostgres.csproj|solutionrelative:loggingpostgres\\service\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58B156C1-9A91-4B89-8858-AD0BEDB7E8FD}|LoggingPostgres\\LoggingPostgres.csproj|d:\\nikita\\loggingpostgres\\loggingpostgres\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58B156C1-9A91-4B89-8858-AD0BEDB7E8FD}|LoggingPostgres\\LoggingPostgres.csproj|solutionrelative:loggingpostgres\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58B156C1-9A91-4B89-8858-AD0BEDB7E8FD}|LoggingPostgres\\LoggingPostgres.csproj|d:\\nikita\\loggingpostgres\\loggingpostgres\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58B156C1-9A91-4B89-8858-AD0BEDB7E8FD}|LoggingPostgres\\LoggingPostgres.csproj|solutionrelative:loggingpostgres\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58B156C1-9A91-4B89-8858-AD0BEDB7E8FD}|LoggingPostgres\\LoggingPostgres.csproj|d:\\nikita\\loggingpostgres\\loggingpostgres\\data\\loggingdbcontext .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58B156C1-9A91-4B89-8858-AD0BEDB7E8FD}|LoggingPostgres\\LoggingPostgres.csproj|solutionrelative:loggingpostgres\\data\\loggingdbcontext .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58B156C1-9A91-4B89-8858-AD0BEDB7E8FD}|LoggingPostgres\\LoggingPostgres.csproj|d:\\nikita\\loggingpostgres\\loggingpostgres\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{58B156C1-9A91-4B89-8858-AD0BEDB7E8FD}|LoggingPostgres\\LoggingPostgres.csproj|solutionrelative:loggingpostgres\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20251031065859_InitialLogSetup.cs",
+              "DocumentMoniker": "D:\\Nikita\\LoggingPostgres\\LoggingPostgres\\Migrations\\LoggingDb\\20251031065859_InitialLogSetup.cs",
+              "RelativeDocumentMoniker": "LoggingPostgres\\Migrations\\LoggingDb\\20251031065859_InitialLogSetup.cs",
+              "ToolTip": "D:\\Nikita\\LoggingPostgres\\LoggingPostgres\\Migrations\\LoggingDb\\20251031065859_InitialLogSetup.cs",
+              "RelativeToolTip": "LoggingPostgres\\Migrations\\LoggingDb\\20251031065859_InitialLogSetup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T06:59:00.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20251031065223_InitialCreate.cs",
+              "DocumentMoniker": "D:\\Nikita\\LoggingPostgres\\LoggingPostgres\\Migrations\\20251031065223_InitialCreate.cs",
+              "RelativeDocumentMoniker": "LoggingPostgres\\Migrations\\20251031065223_InitialCreate.cs",
+              "ToolTip": "D:\\Nikita\\LoggingPostgres\\LoggingPostgres\\Migrations\\20251031065223_InitialCreate.cs",
+              "RelativeToolTip": "LoggingPostgres\\Migrations\\20251031065223_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T06:52:23.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UsersController .cs",
+              "DocumentMoniker": "D:\\Nikita\\LoggingPostgres\\LoggingPostgres\\Controllers\\UsersController .cs",
+              "RelativeDocumentMoniker": "LoggingPostgres\\Controllers\\UsersController .cs",
+              "ToolTip": "D:\\Nikita\\LoggingPostgres\\LoggingPostgres\\Controllers\\UsersController .cs",
+              "RelativeToolTip": "LoggingPostgres\\Controllers\\UsersController .cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA1wCAAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T06:48:41.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "D:\\Nikita\\LoggingPostgres\\LoggingPostgres\\Service\\UserService.cs",
+              "RelativeDocumentMoniker": "LoggingPostgres\\Service\\UserService.cs",
+              "ToolTip": "D:\\Nikita\\LoggingPostgres\\LoggingPostgres\\Service\\UserService.cs",
+              "RelativeToolTip": "LoggingPostgres\\Service\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T06:45:22.008Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Nikita\\LoggingPostgres\\LoggingPostgres\\Program.cs",
+              "RelativeDocumentMoniker": "LoggingPostgres\\Program.cs",
+              "ToolTip": "D:\\Nikita\\LoggingPostgres\\LoggingPostgres\\Program.cs",
+              "RelativeToolTip": "LoggingPostgres\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T06:40:51.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Nikita\\LoggingPostgres\\LoggingPostgres\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "LoggingPostgres\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\Nikita\\LoggingPostgres\\LoggingPostgres\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "LoggingPostgres\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T06:20:30.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Nikita\\LoggingPostgres\\LoggingPostgres\\appsettings.json",
+              "RelativeDocumentMoniker": "LoggingPostgres\\appsettings.json",
+              "ToolTip": "D:\\Nikita\\LoggingPostgres\\LoggingPostgres\\appsettings.json",
+              "RelativeToolTip": "LoggingPostgres\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-31T06:16:48.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoggingDbContext .cs",
+              "DocumentMoniker": "D:\\Nikita\\LoggingPostgres\\LoggingPostgres\\Data\\LoggingDbContext .cs",
+              "RelativeDocumentMoniker": "LoggingPostgres\\Data\\LoggingDbContext .cs",
+              "ToolTip": "D:\\Nikita\\LoggingPostgres\\LoggingPostgres\\Data\\LoggingDbContext .cs",
+              "RelativeToolTip": "LoggingPostgres\\Data\\LoggingDbContext .cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA5wBcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T06:11:46.065Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

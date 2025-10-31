@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "+y2rRzxyx90b6k0wn1Hg0QKdXNbZ6eGbdHsdtM23Xcc=",
+  "Source": "LoggingPostgres",
+  "BasePath": "_content/LoggingPostgres",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

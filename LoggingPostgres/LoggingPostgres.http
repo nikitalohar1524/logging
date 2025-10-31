@@ -1,0 +1,6 @@
+@LoggingPostgres_HostAddress = http://localhost:5183
+
+GET {{LoggingPostgres_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
